@@ -1,5 +1,3 @@
-## Build and Deployment
-
 ### Vite Build Pipeline
 
 **Development:**
