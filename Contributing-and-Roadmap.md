@@ -1,5 +1,3 @@
-## Contributing and Roadmap
-
 ### Contributing Workflow
 
 1. Fork the repository
