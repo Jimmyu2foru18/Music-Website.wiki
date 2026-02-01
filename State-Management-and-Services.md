@@ -1,5 +1,3 @@
-## State Management and Services
-
 ### Shared State with React Context API
 
 Common patterns include:
