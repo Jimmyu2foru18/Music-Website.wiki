@@ -1,5 +1,3 @@
-## Runtime Behavior and Features
-
 This section describes how the application behaves at runtime based on the README.
 
 ---
