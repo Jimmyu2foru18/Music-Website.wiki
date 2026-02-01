@@ -1,4 +1,6 @@
-**Music Website** is a modern frontend application that provides a music‑oriented browsing and interaction experience, implemented with **React**, **TypeScript**, and **Vite**.[file:1] The project is deployed as a static site via **GitHub Pages**, with a live demo exposed through the badges in the repository README.[file:1]
+**Music Website** is a modern frontend application that provides a music‑oriented browsing and interaction experience, implemented with **React**, **TypeScript**, and **Vite**.[file:1] 
+
+The project is deployed as a static site via **GitHub Pages**, with a live demo exposed through the badges in the repository README.[file:1]
 
 This wiki documents the technical details of the project: environment setup, build pipeline, architecture, runtime behavior, and extension points.
 
