@@ -1,5 +1,3 @@
-## Installation and Setup
-
 This page explains how to set up **Music Website** for local development using the standard **React + TypeScript + Vite** toolchain.
 
 ---
